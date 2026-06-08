@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eljhon Lapay Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-logo">EL.</div>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#work">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-cta">Hire Me</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-tag">
+            Available for Freelance
+        </div>
+
+        <h1 class="hero-title">
+            Eljhon Lapay
+        </h1>
+
+        <p class="hero-sub">
+            BSIT Student & Aspiring Full-Stack Developer.<br>
+            I build websites, applications, and creative digital experiences.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+
+        <div class="container about-grid">
+
+            <div class="about-image-wrap">
+
+                <img src="lapay.jpg" alt="Eljhon Lapay" class="about-img">
+
+                <div class="about-badge">
+                    <span class="badge-num">BSIT</span>
+                    <span class="badge-text">
+                        Student<br>Developer
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="about-content">
+
+                <span class="section-label">About Me</span>
+
+                <h2 class="section-title">
+                    I turn ideas into digital solutions
+                </h2>
+
+                <p>
+                    Hi, I'm Eljhon Lapay, a Bachelor of Science in Information Technology (BSIT)
+                    student passionate about web development, programming, and UI/UX design.
+                </p>
+
+                <p>
+                    I enjoy creating responsive websites, learning new technologies,
+                    and building projects that solve real-world problems.
+                </p>
+
+                <div class="about-stats">
+
+                    <div class="stat">
+                        <span class="stat-num">10+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+
+                    <div class="stat">
+                        <span class="stat-num">BSIT</span>
+                        <span class="stat-label">Student</span>
+                    </div>
+
+                    <div class="stat">
+                        <span class="stat-num">2026</span>
+                        <span class="stat-label">Portfolio</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="work">
+
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-label">Portfolio</span>
+                <h2 class="section-title">My Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Parking Fee Monitoring System</h3>
+                        <p>
+                            A C++ project for monitoring vehicle parking and computing parking fees.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Student Attendance System</h3>
+                        <p>
+                            Attendance monitoring system for students using a digital platform.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>
+                            Responsive portfolio website showcasing projects and skills.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills section" id="skills">
+
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-label">Skills</span>
+                <h2 class="section-title">Technical Skills</h2>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <h3>HTML & CSS</h3>
+                    <p>Responsive web design and layouts.</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>JavaScript</h3>
+                    <p>Interactive website functionality.</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>C++ Programming</h3>
+                    <p>Console applications and system projects.</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>UI/UX Design</h3>
+                    <p>Designing user-friendly interfaces.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+
+        <div class="container contact-inner">
+
+            <span class="section-label">Contact</span>
+
+            <h2 class="section-title">
+                Let's Work Together
+            </h2>
+
+            <p class="contact-sub">
+                Feel free to contact me for projects and collaborations.
+            </p>
+
+            <form class="contact-form">
+
+                <input type="text" placeholder="Your Name">
+
+                <input type="email" placeholder="Your Email">
+
+                <textarea rows="5" placeholder="Message"></textarea>
+
+                <button class="btn btn-primary">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <span>
+            © 2026 Eljhon Lapay. All Rights Reserved.
+        </span>
+
+    </footer>
+
+</body>
+</html>
